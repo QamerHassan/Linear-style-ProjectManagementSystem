@@ -1,0 +1,8 @@
+F:\Users\Qamer Hassan\linear-stylePMS\backend\LinearApi\obj\Debug\net10.0\LinearApi.csproj.AssemblyReference.cache
+F:\Users\Qamer Hassan\linear-stylePMS\backend\LinearApi\obj\Debug\net10.0\rpswa.dswa.cache.json
+F:\Users\Qamer Hassan\linear-stylePMS\backend\LinearApi\obj\Debug\net10.0\LinearApi.GeneratedMSBuildEditorConfig.editorconfig
+F:\Users\Qamer Hassan\linear-stylePMS\backend\LinearApi\obj\Debug\net10.0\LinearApi.AssemblyInfoInputs.cache
+F:\Users\Qamer Hassan\linear-stylePMS\backend\LinearApi\obj\Debug\net10.0\LinearApi.AssemblyInfo.cs
+F:\Users\Qamer Hassan\linear-stylePMS\backend\LinearApi\obj\Debug\net10.0\LinearApi.csproj.CoreCompileInputs.cache
+F:\Users\Qamer Hassan\linear-stylePMS\backend\LinearApi\obj\Debug\net10.0\LinearApi.MvcApplicationPartsAssemblyInfo.cs
+F:\Users\Qamer Hassan\linear-stylePMS\backend\LinearApi\obj\Debug\net10.0\LinearApi.MvcApplicationPartsAssemblyInfo.cache
